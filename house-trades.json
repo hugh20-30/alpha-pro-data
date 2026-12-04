@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T07:14:17.972Z",
+  "generatedAt": "2026-12-04T07:55:38.255Z",
   "source": "https://disclosures-clerk.house.gov",
-  "filingsProcessed": 1912,
+  "filingsProcessed": 1913,
   "filingsFailed": 0,
-  "tradeCount": 15351,
+  "tradeCount": 15352,
   "trades": [
     {
       "name": "Steve Cohen",
@@ -107,6 +107,19 @@
       "sector": "Other",
       "assetType": "stock",
       "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
+      "source": "house-clerk"
+    },
+    {
+      "name": "Debbie Dingell",
+      "ticker": "KO",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2026-11-23",
+      "date": "Nov 23, 2026",
+      "sector": "Other",
+      "assetType": "stock",
+      "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
       "source": "house-clerk"
     },
     {
