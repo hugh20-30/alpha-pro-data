@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T08:05:28.617Z",
+  "generatedAt": "2026-12-08T02:00:54.338Z",
   "source": "https://disclosures-clerk.house.gov",
-  "filingsProcessed": 1918,
+  "filingsProcessed": 1921,
   "filingsFailed": 0,
-  "tradeCount": 15361,
+  "tradeCount": 15364,
   "trades": [
     {
       "name": "Steve Cohen",
@@ -240,6 +240,19 @@
       "source": "house-clerk"
     },
     {
+      "name": "Lloyd Doggett",
+      "ticker": "PG",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-11-16",
+      "date": "Nov 16, 2026",
+      "sector": "Other",
+      "assetType": "stock",
+      "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
+      "source": "house-clerk"
+    },
+    {
       "name": "Kevin Hern",
       "ticker": "CMI",
       "action": "SELL",
@@ -276,6 +289,19 @@
       "sector": "Other",
       "assetType": "stock",
       "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf",
+      "source": "house-clerk"
+    },
+    {
+      "name": "Mike Kelly",
+      "ticker": "MCD",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-11-12",
+      "date": "Nov 12, 2026",
+      "sector": "Other",
+      "assetType": "stock",
+      "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf",
       "source": "house-clerk"
     },
     {
@@ -1199,6 +1225,19 @@
       "sector": "Other",
       "assetType": "stock",
       "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf",
+      "source": "house-clerk"
+    },
+    {
+      "name": "Greg Steube",
+      "ticker": "PNFP",
+      "action": "SELL",
+      "value": "$15,001 - $50,000",
+      "valueMid": 32501,
+      "dateISO": "2026-10-29",
+      "date": "Oct 29, 2026",
+      "sector": "Other",
+      "assetType": "stock",
+      "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
       "source": "house-clerk"
     },
     {
