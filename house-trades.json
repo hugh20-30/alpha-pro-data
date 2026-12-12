@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T15:03:49.883Z",
+  "generatedAt": "2026-12-12T09:32:56.554Z",
   "source": "https://disclosures-clerk.house.gov",
-  "filingsProcessed": 1935,
+  "filingsProcessed": 1938,
   "filingsFailed": 0,
-  "tradeCount": 15387,
+  "tradeCount": 15390,
   "trades": [
     {
       "name": "Steve Cohen",
@@ -68,6 +68,32 @@
       "sector": "Other",
       "assetType": "stock",
       "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033889.pdf",
+      "source": "house-clerk"
+    },
+    {
+      "name": "David J. Taylor",
+      "ticker": "T",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-12-09",
+      "date": "Dec 9, 2026",
+      "sector": "Other",
+      "assetType": "stock",
+      "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+      "source": "house-clerk"
+    },
+    {
+      "name": "David J. Taylor",
+      "ticker": "JPM",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-12-09",
+      "date": "Dec 9, 2026",
+      "sector": "Other",
+      "assetType": "stock",
+      "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
       "source": "house-clerk"
     },
     {
@@ -276,6 +302,19 @@
       "sector": "Other",
       "assetType": "stock",
       "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036883.pdf",
+      "source": "house-clerk"
+    },
+    {
+      "name": "Jake Auchincloss",
+      "ticker": "STT",
+      "action": "SELL",
+      "value": "$50,001 - $100,000",
+      "valueMid": 75001,
+      "dateISO": "2026-11-17",
+      "date": "Nov 17, 2026",
+      "sector": "Other",
+      "assetType": "stock",
+      "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf",
       "source": "house-clerk"
     },
     {
