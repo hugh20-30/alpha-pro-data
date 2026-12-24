@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T13:51:04.054Z",
+  "generatedAt": "2026-12-24T22:53:24.597Z",
   "source": "https://disclosures-clerk.house.gov",
-  "filingsProcessed": 1961,
+  "filingsProcessed": 1962,
   "filingsFailed": 0,
-  "tradeCount": 18449,
+  "tradeCount": 18450,
   "trades": [
     {
       "name": "Steve Cohen",
@@ -432,6 +432,19 @@
       "sector": "Fixed Income",
       "assetType": "bond",
       "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038041.pdf",
+      "source": "house-clerk"
+    },
+    {
+      "name": "Dwight Evans",
+      "ticker": "NVDA",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-12-11",
+      "date": "Dec 11, 2026",
+      "sector": "Other",
+      "assetType": "stock",
+      "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
       "source": "house-clerk"
     },
     {
