@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T19:59:34.270Z",
+  "generatedAt": "2026-12-30T06:19:55.985Z",
   "source": "https://disclosures-clerk.house.gov",
-  "filingsProcessed": 1962,
+  "filingsProcessed": 1964,
   "filingsFailed": 0,
-  "tradeCount": 18450,
+  "tradeCount": 18451,
   "trades": [
     {
       "name": "Steve Cohen",
@@ -68,6 +68,19 @@
       "sector": "Other",
       "assetType": "stock",
       "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033889.pdf",
+      "source": "house-clerk"
+    },
+    {
+      "name": "David J. Taylor",
+      "ticker": "MPC",
+      "action": "SELL",
+      "value": "$1,001 - $15,000",
+      "valueMid": 8001,
+      "dateISO": "2026-12-21",
+      "date": "Dec 21, 2026",
+      "sector": "Other",
+      "assetType": "stock",
+      "receipt": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf",
       "source": "house-clerk"
     },
     {
